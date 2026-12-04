@@ -16,7 +16,7 @@ A legfrissebb verzió: **[Releases → Latest](../../releases/latest)**
 
 | Fájl | Mikor válaszd |
 |---|---|
-| `KarPC-Setup-x.y.z.exe` | Telepítő: Program Files mappa, Start menü parancsikon, eltávolítás a Beállításokban. Internet nélkül is telepíthető. |
+| `Setup-KarPC-x.y.z.exe` | Telepítő: Program Files mappa, Start menü parancsikon, eltávolítás a Beállításokban. Internet nélkül is telepíthető. |
 | `KarPC.exe` | Hordozható: egyetlen fájl, nem kell telepíteni, letöltés után (akár pendrive-ról) azonnal indítható. |
 
 A .NET futtatókörnyezet mindkettőben benne van.
