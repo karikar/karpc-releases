@@ -14,21 +14,25 @@
 
 A legfrissebb verzió: **[Releases → Latest](../../releases/latest)**
 
-| Fájl | Leírás |
+| Fájl | Mikor válaszd |
 |---|---|
-| `KarPC.exe` | Egyetlen fájl, nem kell telepíteni: letöltés után azonnal indítható (a .NET futtatókörnyezet benne van). |
+| `KarPC-Setup-x.y.z.exe` | Telepítő: Program Files mappa, Start menü parancsikon, eltávolítás a Beállításokban. Internet nélkül is telepíthető. |
+| `KarPC.exe` | Hordozható: egyetlen fájl, nem kell telepíteni, letöltés után (akár pendrive-ról) azonnal indítható. |
+
+A .NET futtatókörnyezet mindkettőben benne van.
 
 ## Frissítés
 
 A KarPC indításkor magától ellenőrzi, van-e új verzió ebben a repóban. Ha van, felugró
-ablakban mutatja az újdonságokat, és a **Frissítés** gombbal azonnal lecseréli magát az új
-verzióra (SHA-256 ellenőrzéssel). Kézzel a címsor verziógombjával, parancssorból a
+ablakban mutatja az újdonságokat, és a **Frissítés** gombbal azonnal frissíthető (SHA-256
+ellenőrzéssel): a telepített változat az új telepítőt futtatja csendes módban, a hordozható
+lecseréli magát az új `KarPC.exe`-re. Kézzel a címsor verziógombjával, parancssorból a
 `KarPC.exe --update` paranccsal lehet frissíteni.
 
 ## Rendszerkövetelmények
 
 - Windows 11 vagy Windows 10, x64
-- Telepítés nem kell; egyes adatokhoz és műveletekhez rendszergazdai engedély kell
+- Egyes adatokhoz és műveletekhez rendszergazdai engedély kell
 
 ---
 
